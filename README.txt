@@ -1,1 +1,1 @@
-Es readme faili aris chveni projectis agwera.
+Es readme faili aris chveni projectis agwera.ragac teqsti
